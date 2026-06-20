@@ -1,0 +1,49 @@
+# Reverse-engineered YC Startup School Paris application.
+# The live form is behind a YC login, so these fields are reconstructed from the
+# standard shape of a YC event founder-screen: are you really building, how far
+# along, are you technical, what have you shipped, why this room.
+
+event: "Y Combinator - Startup School Paris (29 June 2026)"
+
+# Short factual fields the agent fills verbatim (no model call needed).
+facts:
+  first_name: "Freddie"
+  last_name: "Chambers"
+  email: "freddiecaspian@gmail.com"
+  city: "Fontainebleau & London"
+  linkedin: "https://linkedin.com/in/freddiechambers"
+  github: "https://github.com/freddiecaspian"
+  role: "Founder (solo)"
+  technical: "Yes - Python, SwiftUI, Node.js, SQL; Claude Code, Anthropic API, AWS, MCP"
+  student: "INSEAD MBA, Class of 2026"
+  company_name: "NightDraft"
+  company_url: "https://github.com/freddiecaspian"
+  stage: "Live in production with first customer (pilot). Solo founder, pre-revenue."
+  team_size: 1
+  heard_via: "Y Combinator on X, and the INSEAD founder community"
+
+# Free-text questions the agent drafts in my voice.
+questions:
+  - id: what_are_you_working_on
+    prompt: "What are you working on? Explain how it works."
+    max_words: 180
+
+  - id: most_impressive
+    prompt: >
+      What is the most impressive thing you have built or done?
+      Lead with the GitHub profile, then the strongest concrete examples.
+    max_words: 200
+
+  - id: personal_setup
+    prompt: >
+      Tell us something about how you work. Explain my personal operating
+      system - the Obsidian vault plus the agentic Claude Code setup.
+    max_words: 150
+
+  - id: why_attend
+    prompt: "Why do you want to attend Startup School Paris?"
+    max_words: 120
+
+  - id: anything_else
+    prompt: "Anything else? A fun fact is welcome."
+    max_words: 60
